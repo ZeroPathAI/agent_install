@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Installs the ZeroPath Cursor project rule into the current project.
+#
+# Cursor reads rules from <project>/.cursor/rules/, so this must be run once
+# per project (global Cursor "User Rules" are only editable through the GUI).
+# The rule directs Cursor's agent to scan the code it writes with the
+# `zeropath` MCP tools.
+set -euo pipefail
+
+TEMPLATE="${ZEROPATH_HOME:-$HOME/.zeropath}/rules/cursor-rule.mdc"
+TARGET_DIR="${1:-.}/.cursor/rules"
+
+if [ ! -f "$TEMPLATE" ]; then
+  echo "error: rule template not found at $TEMPLATE — re-run the agent_install installer." >&2
+  exit 1
+fi
+
+mkdir -p "$TARGET_DIR"
+cp "$TEMPLATE" "$TARGET_DIR/zeropath.mdc"
+echo "Installed ZeroPath Cursor rule at $TARGET_DIR/zeropath.mdc"
