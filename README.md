@@ -36,7 +36,7 @@ Useful flags (after `bash -s --`): `--agents claude,codex,cursor`,
 ## How it integrates with agents
 
 Full documentation lives on the ZeroPath docs site:
-[docs.zeropath.com/developer-tools/coding-agents/overview](https://docs.zeropath.com/developer-tools/coding-agents/overview).
+[zeropath.com/docs/developer-tools/coding-agents/overview](https://zeropath.com/docs/developer-tools/coding-agents/overview).
 The short version — there are two deliberately different mechanisms:
 
 1. **MCP (agent-initiated).** Each agent gets the
@@ -61,7 +61,7 @@ The short version — there are two deliberately different mechanisms:
      `ZEROPATH_BLOCKING_STOP_HOOKS=true` in `~/.zeropath/config.env`.
 
 Scans run against ZeroPath's
-[On-Demand Code Scan API](https://docs.zeropath.com/developer-tools/async-code-scans),
+[On-Demand Code Scan API](https://zeropath.com/docs/developer-tools/async-code-scans),
 which analyzes just the submitted diff/files (typically tens of seconds) and
 supports an `additionalContext` field for task context. Agent-triggered scans
 are tagged `metadata.caller: "agent"` so they're distinguishable in scan
@@ -99,11 +99,11 @@ The MCP server itself runs on demand via
 Canonical docs live on the ZeroPath docs site (this repo intentionally keeps
 none of its own beyond this README, so there is a single source of truth):
 
-- [Overview & architecture](https://docs.zeropath.com/developer-tools/coding-agents/overview)
-- [Claude Code](https://docs.zeropath.com/developer-tools/coding-agents/claude-code)
-- [Codex](https://docs.zeropath.com/developer-tools/coding-agents/codex)
-- [Cursor](https://docs.zeropath.com/developer-tools/coding-agents/cursor)
-- [Configuration reference](https://docs.zeropath.com/developer-tools/coding-agents/configuration)
+- [Overview & architecture](https://zeropath.com/docs/developer-tools/coding-agents/overview)
+- [Claude Code](https://zeropath.com/docs/developer-tools/coding-agents/claude-code)
+- [Codex](https://zeropath.com/docs/developer-tools/coding-agents/codex)
+- [Cursor](https://zeropath.com/docs/developer-tools/coding-agents/cursor)
+- [Configuration reference](https://zeropath.com/docs/developer-tools/coding-agents/configuration)
 
 ## Uninstall
 

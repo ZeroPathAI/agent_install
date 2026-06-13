@@ -6,7 +6,7 @@
 # registers the ZeroPath MCP server (so the agent can scan code it writes via
 # the On-Demand Code Scan API), installs deterministic stop hooks where the
 # agent supports them, and adds rules/guidance directing the agent to use
-# them. Docs: https://docs.zeropath.com/developer-tools/coding-agents/overview
+# them. Docs: https://zeropath.com/docs/developer-tools/coding-agents/overview
 # (source: https://github.com/ZeroPathAI/agent_install).
 #
 # Usage:
@@ -154,7 +154,7 @@ if [ ! -f "$ZEROPATH_HOME/config.env" ]; then
   log "Writing default hook settings to $ZEROPATH_HOME/config.env"
   cat > "$ZEROPATH_HOME/config.env" <<EOF
 # ZeroPath coding-agent integration settings. See
-# https://docs.zeropath.com/developer-tools/coding-agents/configuration
+# https://zeropath.com/docs/developer-tools/coding-agents/configuration
 ZEROPATH_BLOCKING_STOP_HOOKS=false
 ZEROPATH_HOOK_SEVERITY_THRESHOLD=high
 ZEROPATH_HOOK_TIMEOUT_SECONDS=240
